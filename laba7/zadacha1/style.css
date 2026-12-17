@@ -1,0 +1,135 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e0e0e0;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.phone-screen {
+    width: 100%;
+    max-width: 450px;
+    background-color: #ffffff;
+    border: 2px solid #000000;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    background-color: #f6c6c9;
+    border-bottom: 2px solid #000000;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 20px;
+}
+
+.main {
+    padding: 20px;
+}
+
+.card {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px dashed #999999;
+}
+
+.card:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.card-img {
+    width: 70px;
+    height: 70px;
+    background-color: #fceea7;
+    border: 1px solid #000000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    color: #2e7d32;
+    margin-right: 15px;
+}
+
+.card-text {
+    flex-grow: 1;
+    font-size: 14px;
+}
+
+.card-text p {
+    margin: 5px 0 0 0;
+    color: #444444;
+}
+
+.card-buttons {
+    display: flex;
+    flex-direction: column;
+    margin-left: 10px;
+}
+
+.btn {
+    background-color: #bde0e6;
+    border: 1px solid #000000;
+    padding: 5px 10px;
+    margin-bottom: 5px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.btn:last-child {
+    margin-bottom: 0;
+}
+
+.footer {
+    background-color: #f6c6c9;
+    border-top: 2px solid #000000;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+}
+
+.footer-block {
+    width: 45%;
+}
+
+.footer-block p {
+    margin: 5px 0 0 0;
+}
+
+@media (max-width: 400px) {
+    body {
+        padding: 0;
+    }
+    
+    .phone-screen {
+        border: none;
+        min-height: 100vh;
+    }
+    
+    .card {
+        flex-wrap: wrap;
+    }
+    
+    .card-text {
+        width: calc(100% - 85px);
+    }
+    
+    .card-buttons {
+        flex-direction: row;
+        width: 100%;
+        margin-left: 0;
+        margin-top: 10px;
+    }
+    
+    .btn {
+        margin-bottom: 0;
+        margin-right: 10px;
+    }
+}
